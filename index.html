@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dappili Lakshmi Prasanna | Professional Portfolio</title>
+    <meta name="description" content="Professional portfolio of Dappili Lakshmi Prasanna, a B.Tech Computer Science & Engineering student at GTMW College. Software engineering, Python development, and web solutions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glow Effects -->
+    <div class="glow-bg glow-primary" id="glow1"></div>
+    <div class="glow-bg glow-secondary" id="glow2"></div>
+    <!-- Header Navigation -->
+    <header class="navbar-header" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-accent">&lt;</span>DLP<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-links">
+                <a href="#about" class="nav-link active" id="link-about">About</a>
+                <a href="#education" class="nav-link" id="link-education">Education</a>
+                <a href="#skills" class="nav-link" id="link-skills">Skills</a>
+                <a href="#achievements" class="nav-link" id="link-achievements">Achievements</a>
+                <a href="#projects" class="nav-link" id="link-projects">Projects</a>
+                <a href="#contact" class="nav-link nav-btn" id="link-contact">Let's Connect</a>
+            </nav>
+            <button class="menu-toggle" id="menu-btn" aria-label="Toggle Navigation Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span>
+                        Open to Opportunities
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Prasanna</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typing-text" id="role-text">Computer Science Student</span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        An ambitious Computer Science & Engineering undergraduate passionate about writing efficient code, building elegant web layouts, and unlocking data insights. Armed with solid foundations in Python, C, and HTML.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary" id="hero-btn-contact">Get In Touch</a>
+                        <a href="#projects" class="btn btn-secondary" id="hero-btn-work">View My Work</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/dappililakshmiprasanna2005-bit" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/dappili-lakshmi-prasanna-7a6622333/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-frame">
+                        <img src="assets/profile.jpg" alt="Dappili Lakshmi Prasanna" class="profile-img" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600'">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-card glass-panel">
+                        <h3>Passionate Developer & Learner</h3>
+                        <p>
+                            Hello! I am <strong>Dappili Lakshmi Prasanna</strong>, a Computer Science & Engineering undergraduate at GTMW College based in Andhra Pradesh, India. I am highly motivated, energetic, and eager to leverage my software design skills to solve real-world problems.
+                        </p>
+                        <p>
+                            My engineering journey is driven by a deep curiosity about how systems function, leading me to master programming languages like Python and C, alongside exploring modern web architecture. I excel at collaborative environments, critical thinking, and structured execution.
+                        </p>
+                        <div class="personal-info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Email</span>
+                                <span class="info-value"><a href="mailto:dappililakshmiprasanna2005@gmail.com">dappililakshmiprasanna2005@gmail.com</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Phone</span>
+                                <span class="info-value"><a href="tel:8897527962">+91 8897527962</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Kadapa, Andhra Pradesh</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="soft-skills-card glass-panel">
+                        <h3>Key Soft Skills</h3>
+                        <div class="skills-bar-container">
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-header">
+                                    <span>Leadership</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner glow-accent-cyan" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-header">
+                                    <span>Communication</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner glow-accent-purple" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-header">
+                                    <span>Teamwork</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner glow-accent-cyan" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-header">
+                                    <span>Problem Solving</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner glow-accent-purple" style="width: 88%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Education Section -->
+        <section id="education" class="education-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">My <span class="text-gradient">Education</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="timeline">
+                    <!-- Education Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot glow-accent-cyan"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">2023 - 2027</span>
+                            <h3>Bachelor of Technology (B.Tech)</h3>
+                            <h4>Computer Science & Engineering</h4>
+                            <p class="timeline-institution">GTMW College, Peddasettipalle (V), Proddutur</p>
+                            <p class="timeline-desc">Currently pursuing fundamental and advanced coursework in software development, data structures, algorithms, and web solutions.</p>
+                        </div>
+                    </div>
+                    <!-- Education Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot glow-accent-purple"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">2020 - 2023</span>
+                            <h3>Intermediate (MPC)</h3>
+                            <h4>S.V.B.J.R College</h4>
+                            <div class="timeline-badge">CGPA: 75%</div>
+                            <p class="timeline-desc">Focused on Mathematics, Physics, and Chemistry, building a solid analytical and problem-solving foundation.</p>
+                        </div>
+                    </div>
+                    <!-- Education Item 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot glow-accent-cyan"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">2015 - 2020</span>
+                            <h3>Schooling</h3>
+                            <h4>Deepthi High School, B.Mattam</h4>
+                            <div class="timeline-badge">GPA: 92% (9.2 GPA)</div>
+                            <p class="timeline-desc">Completed secondary school education with academic honors and participation in multiple school science symposia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Python -->
+                    <div class="skill-card glass-panel text-center">
+                        <div class="skill-icon-box python-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        </div>
+                        <h3>Python</h3>
+                        <p class="skill-level">Advanced</p>
+                        <div class="skill-card-progress">
+                            <div class="progress-ring-wrap">
+                                <span class="progress-percent">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- C -->
+                    <div class="skill-card glass-panel text-center">
+                        <div class="skill-icon-box c-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-4a4 4 0 1 0 0 8h4M21 14h-5"></path></svg>
+                        </div>
+                        <h3>C Language</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-card-progress">
+                            <div class="progress-ring-wrap">
+                                <span class="progress-percent">78%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- HTML5 -->
+                    <div class="skill-card glass-panel text-center">
+                        <div class="skill-icon-box html-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20l4-16m4 4l4 4-4 4M6 8l-4 4 4 4"></path></svg>
+                        </div>
+                        <h3>HTML & CSS</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-card-progress">
+                            <div class="progress-ring-wrap">
+                                <span class="progress-percent">82%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Excel -->
+                    <div class="skill-card glass-panel text-center">
+                        <div class="skill-icon-box excel-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+                        </div>
+                        <h3>Microsoft Excel</h3>
+                        <p class="skill-level">Advanced Tips & Tricks</p>
+                        <div class="skill-card-progress">
+                            <div class="progress-ring-wrap">
+                                <span class="progress-percent">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Certifications & <span class="text-gradient">Achievements</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card glass-panel">
+                        <div class="achievement-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-date">2K24</span>
+                            <h3>Technical Quiz Winner</h3>
+                            <p class="achievement-provider">GITAM Nexus 2K24, National Level Technical Symposium</p>
+                            <p class="achievement-desc">Secured first place in an intensive computer science and technology quiz pitting top regional engineering teams against each other.</p>
+                        </div>
+                    </div>
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card glass-panel">
+                        <div class="achievement-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-date">2K23</span>
+                            <h3>Performance Mindset Workshop</h3>
+                            <p class="achievement-provider">Worklife Mentors & Gouthami Institute of Technology</p>
+                            <p class="achievement-desc">Completed executive coaching on cognitive frameworks, positive workflows, team dynamics, and mental efficiency.</p>
+                        </div>
+                    </div>
+                    <!-- Achievement 3 -->
+                    <div class="achievement-card glass-panel">
+                        <div class="achievement-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-date">2K24</span>
+                            <h3>Mastering Excel Tips & Tricks</h3>
+                            <p class="achievement-provider">Gouthami Institute of Technology & Management for Women</p>
+                            <p class="achievement-desc">Certified in professional spreadsheets, mastering advanced formulas, lookup tables, and pivot dashboards for data analytics.</p>
+                        </div>
+                    </div>
+                    <!-- Achievement 4 -->
+                    <div class="achievement-card glass-panel">
+                        <div class="achievement-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-date">2K24</span>
+                            <h3>PrepInsta Python & HTML Certifications</h3>
+                            <p class="achievement-provider">PrepInsta Academy</p>
+                            <p class="achievement-desc">Completed formal assessments demonstrating coding proficiency in object-oriented Python scripting and responsive HTML web structures.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-panel">
+                        <div class="project-image-box">
+                            <div class="project-overlay">
+                                <a href="https://github.com/dappililakshmiprasanna2005-bit" target="_blank" class="project-link" aria-label="View Source Code">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                            <div class="project-img-placeholder glow-primary-border">
+                                <div class="project-icon-svg">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Python / Web Tech</span>
+                            <h3>Interactive Portfolio Hub</h3>
+                            <p>A responsive, highly optimized portfolio layout showing clean structure and smooth modern design aesthetics. Equipped with light tracking features.</p>
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card glass-panel">
+                        <div class="project-image-box">
+                            <div class="project-overlay">
+                                <a href="https://github.com/dappililakshmiprasanna2005-bit" target="_blank" class="project-link" aria-label="View Source Code">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                            <div class="project-img-placeholder glow-secondary-border">
+                                <div class="project-icon-svg">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Python & C</span>
+                            <h3>Algorithmic System Utility</h3>
+                            <p>An automated utility program that performs highly optimized data parsing and computational sorting, utilizing lightweight recursive algorithms in Python and C.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>C Language</span>
+                                <span>CLI Tools</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card glass-panel">
+                        <div class="project-image-box">
+                            <div class="project-overlay">
+                                <a href="https://github.com/dappililakshmiprasanna2005-bit" target="_blank" class="project-link" aria-label="View Source Code">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                            <div class="project-img-placeholder glow-primary-border">
+                                <div class="project-icon-svg">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Excel / Analytics</span>
+                            <h3>Data Insights & Analytical Engine</h3>
+                            <p>An analytics dashboard modeling student performance data, building complex logical excel systems, and generating insightful visual trends and tables.</p>
+                            <div class="project-tags">
+                                <span>Excel Sheets</span>
+                                <span>Pivot Tables</span>
+                                <span>Data Modeling</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Let's <span class="text-gradient">Connect</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <div class="contact-info-card glass-panel">
+                            <div class="contact-info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p><a href="mailto:dappililakshmiprasanna2005@gmail.com">dappililakshmiprasanna2005@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-info-card glass-panel">
+                            <div class="contact-info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div>
+                                <h4>Call Me</h4>
+                                <p><a href="tel:8897527962">+91 8897527962</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-info-card glass-panel">
+                            <div class="contact-info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>S.Gollapalli, Brahamgarimattam, Kadapa, AP, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-panel glass-panel">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Full Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                                <span class="error-msg" id="name-error">Please enter your name.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" placeholder="Project Inquiry" required>
+                                <span class="error-msg" id="subject-error">Please enter a subject.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Your message here..." required></textarea>
+                                <span class="error-msg" id="message-error">Please enter your message.</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send Message</button>
+                            <div class="form-success-alert" id="form-success">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="success-icon"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                Message sent successfully! I'll get back to you shortly.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Dappili Lakshmi Prasanna. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/dappililakshmiprasanna2005-bit" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/dappili-lakshmi-prasanna-7a6622333/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="scroll-top-btn" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <!-- Main Logic Script -->
+    <script src="script.js"></script>
+</body>
+</html>
